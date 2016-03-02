@@ -300,6 +300,10 @@ This module provides the services, views and javascript for schools to submit th
 - application module
 - `zendframework/zend-inputfilter`: ^2.0
 
+# ER diagram
+
+![ER diagram](https://github.com/eellak/gredu_labs/blob/develop/data/db/er.png)
+
 # Run it:
 
 1. `$ cd gredu_labs`
